@@ -71,6 +71,11 @@ dependencies {
 	testImplementation('org.springframework.boot:spring-boot-starter-test')
 }
 // end::dependencies[]
+
+tasks.named('test') {
+    useJUnitPlatform()
+}
+
 xjc {
     xsdDir.set(layout.projectDirectory.dir("src/main/resources"))
 
