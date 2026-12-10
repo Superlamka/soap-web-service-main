@@ -68,6 +68,7 @@ dependencies {
 
     // Database
     runtimeOnly 'com.mysql:mysql-connector-j'
+    runtimeOnly 'com.h2database:h2'
 
     // JAXB
     implementation 'org.glassfish.jaxb:jaxb-runtime'
@@ -78,7 +79,7 @@ dependencies {
 
     // Testing
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
-    testRuntimeOnly 'com.h2database:h2'
+
 }
 
 tasks.named('test') {
